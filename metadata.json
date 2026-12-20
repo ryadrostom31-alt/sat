@@ -1,0 +1,6 @@
+{
+  "name": "FacetSAT",
+  "description": "Convertisseur 100 % côté client de maillages Wavefront .obj vers B-rep ACIS .sat (ASCII) avec validation topologique et aperçu 3D interactif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

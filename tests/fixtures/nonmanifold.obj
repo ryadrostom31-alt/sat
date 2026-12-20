@@ -1,0 +1,11 @@
+# Arete non-manifold : 3 triangles partagent l'arete (1, 2)
+o NonManifoldEdge
+v 0 0 0
+v 10 0 0
+v 5 8 0
+v 5 -8 0
+v 5 0 8
+
+f 1 2 3
+f 1 4 2
+f 1 2 5

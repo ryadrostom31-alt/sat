@@ -1,0 +1,8 @@
+# Plan ouvert (sheet body)
+o OpenPlane
+v 0 0 0
+v 10 0 0
+v 10 10 0
+v 0 10 0
+
+f 1 2 3 4
